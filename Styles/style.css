@@ -1,0 +1,68 @@
+* {
+    /* font-family: "Lucida Console", "Courier New", monospace; */
+    font-family: 'Nimbus Mono PS', 'Courier New', monospace;
+}
+body {
+    background-color: rgb(245, 245, 245);
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: rgb(255, 166, 0);
+    font-size: 4em;
+    text-align: center;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: black;
+    
+}
+
+.restart-button {
+    display: flex;
+    justify-content: center;
+}
+
+#restart-button {
+    color: rgb(255, 166, 0);
+    font-size: large;
+    font-weight: 600;
+    background-color: whitesmoke;
+    border-color: rgb(255, 166, 0);
+    border-radius: 5px;
+}
+
+#restart-button:hover {
+    background-color: rgb(255, 166, 0);
+    color: whitesmoke;
+
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    grid-template-rows: repeat(3, 150px);
+    gap: 5px;
+    margin: 20px auto;
+    width: 460px;
+}
+
+.cell {
+    display: flex; /* Enables flexbox */
+    justify-content: center; /* Centers content horizontally */
+    align-items: center; /* Centers content vertically */
+    background-color: aquamarine;
+    color: rgb(255, 166, 0);
+    font-size: 3em;
+}
+
+.cell:hover {
+    background-color: rgb(255, 0, 255);
+}
+
+.status-message {
+    display: flex;
+    justify-content: center;
+    color: rgb(255, 166, 0);
+    font-size: 2em;
+    font-weight: 600;
+}
